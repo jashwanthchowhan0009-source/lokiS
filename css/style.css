@@ -195,6 +195,27 @@ h1, h2, h3 { font-family: var(--display); font-weight: 800; line-height: 0.98; l
 .poster-row img { width: 100%; border-radius: 16px; box-shadow: 0 10px 24px rgba(0,0,0,.15); }
 @media (max-width: 700px) { .poster-row { grid-template-columns: 1fr 1fr; } }
 
+/* reviews */
+.reviews { background: var(--cream); border-top: 1px solid var(--line); }
+.rv-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; margin-bottom: 36px; }
+.rv-item { background: #fff; border: 2px solid var(--ink); border-radius: 22px; padding: 20px 22px; display: grid; gap: 8px; }
+.rv-item strong { font: 800 1.3rem/1.1 var(--display); }
+.rv-item .rv-stars { color: #f0a500; letter-spacing: 2px; font-size: 1.2rem; }
+.rv-item p { font-size: 0.98rem; overflow-wrap: anywhere; }
+.rv-item small { font-size: 0.78rem; opacity: 0.6; }
+.rv-empty { opacity: 0.75; }
+.rv-forms { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: start; }
+.rv-card { display: grid; gap: 14px; background: #fff; border: 2px solid var(--ink); border-radius: 26px; padding: clamp(18px, 3vw, 28px); box-shadow: 8px 8px 0 var(--ink); }
+.rv-card h3 { font-size: 1.8rem; }
+.rv-label { font-size: 0.74rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; }
+.stars { display: inline-flex; flex-direction: row-reverse; justify-content: flex-end; gap: 4px; }
+.stars input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.stars label { font-size: 2.2rem; line-height: 1; color: #d7d3c4; cursor: pointer; transition: color .15s; }
+.stars label:hover, .stars label:hover ~ label, .stars input:checked ~ label { color: #f0a500; }
+.stars input:focus-visible + label { outline: 3px solid var(--ink); border-radius: 6px; }
+.rv-msg { font-size: 0.9rem; min-height: 1.2em; }
+@media (max-width: 900px) { .rv-forms { grid-template-columns: 1fr; } }
+
 /* why */
 .why { background: var(--cream); border-block: 1px solid var(--line); }
 .why-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: clamp(28px, 6vw, 90px); align-items: start; }
